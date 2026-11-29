@@ -86,6 +86,8 @@ ul.tick li::before{content:"✓";position:absolute;left:2px;color:var(--amber);f
 .key-numbers{background:var(--ink);color:#F0EDE2;border-radius:var(--radius);padding:24px;margin:24px 0}
 .key-numbers h2{font-size:14px;font-family:var(--font);letter-spacing:.12em;text-transform:uppercase;color:#EFC65C;margin-bottom:16px}
 .key-numbers ul{margin:0;padding:0;list-style:none}
+.key-numbers p{margin:0;padding:12px 0;border-top:1px solid #3A443E;font-size:16px;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+.key-numbers p:first-of-type{border-top:none}
 .key-numbers li{margin:0;padding:12px 0;border-top:1px solid #3A443E;font-size:16px;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
 .key-numbers li:first-child{border-top:none}
 .key-numbers strong{font-family:var(--font);font-size:20px;color:#fff}
