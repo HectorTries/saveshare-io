@@ -143,7 +143,7 @@ BlondeBrokeAndBougie (not on TikTok), Taylor Price @pricelessstay (empty), Charl
 | Brad Nelson | [@debt_free_dad](https://www.tiktok.com/@debt_free_dad) | Debt Free Dad, budgeting systems | 70K |
 | Melissa Jean-Baptiste | [@millennialindebt](https://www.tiktok.com/@millennialindebt) | Paid off $100K student loans, teacher salary | 58K |
 | Allison Baggerly | [@inspiredbudget](https://www.tiktok.com/@inspiredbudget) | Budgeting coach, author | 151K |
-| Becca Bergmann | [@beccanomics101](https://www.tiktok.com/@beccanomics101) | Paid off $320K in 2 years | 111K |
+| Becca Bergmann | [@beccanomics101](https://www.tiktok.com/@beccanomics101) | $700K+ net worth (self-stated "over $700K" at 31, Nov 28 2026 video — verified 2026-11-30; paid off $320K in 2 years) | 111K |
 | Cheryl Vallejo | [@debtfreelivinny](https://www.tiktok.com/@debtfreelivinny) | Debt free living | 233K |
 | Alisa Glutz | [@colormycredit](https://www.tiktok.com/@colormycredit) | Credit educator | 432K |
 | Josh+Chris Steil | [@thecreditbrothers](https://www.tiktok.com/@thecreditbrothers) | Credit and points | 756K |
@@ -158,7 +158,7 @@ BlondeBrokeAndBougie (not on TikTok), Taylor Price @pricelessstay (empty), Charl
 | Daliz Hernandez | [@nuestras_finanzas](https://www.tiktok.com/@nuestras_finanzas) | Finanzas en espanol | 182K |
 | Miranda | [@miranda_andrews](https://www.tiktok.com/@miranda_andrews) | Paid off $45K debt | 276K |
 | Hector Mayorga | [@hector_mayorga](https://www.tiktok.com/@hector_mayorga) | Money educator | 826K |
-| Josue | [@josuesegoviano2](https://www.tiktok.com/@josuesegoviano2) | Money and life | 11K |
+| Josue | [@josuesegoviano2](https://www.tiktok.com/@josuesegoviano2) | $100K net worth at 25 (self-stated Nov 28 2026 video series — verified 2026-11-30) | 11K |
 | Mark Cassara | [@markcassara](https://www.tiktok.com/@markcassara) | Money educator | 684K |
 | Drewkey | [@drewkey5000](https://www.tiktok.com/@drewkey5000) | Money creator | 2.2M |
 | Trell the Trainer | [@trellthetrainer](https://www.tiktok.com/@trellthetrainer) | Saved $10K, invested $7K | 2.3M |
