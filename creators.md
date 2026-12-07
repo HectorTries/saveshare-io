@@ -5,7 +5,7 @@ Source: Hector, via Telegram. Net worth figures are SELF-DESCRIBED by the creato
 | ID | Name | TikTok | Net Worth (self-described, £) |
 |----|------|--------|-------------------------------|
 | mia-rose | Mia Rose | [@miarosemcgrath](https://www.tiktok.com/@miarosemcgrath) | 200,000+ (multiple six-figure, £100K invested — Oct 2026 videos) |
-| sophie-blank | Sophie Blank | [@itssophieblank](https://www.tiktok.com/@itssophieblank) | 240,000 (Nov 15 2026 caption "went from -£33K to £240K", corroborated Nov 7 video "have £240k invested" — verified 2026-11-23; was £230K Sep) |
+| sophie-blank | Sophie Blank | [@itssophieblank](https://www.tiktok.com/@itssophieblank) | 250,000 invested (Nov 30 2026 caption "more than £250k invested" — verified 2026-12-07; net worth £240K Nov 15; was £230K Sep) |
 | james | James Money Stocker | [@jamesmoneystocker](https://www.tiktok.com/@jamesmoneystocker) | 209,000 |
 | trading | Trading & Traveling | [@tradingandtraveling](https://www.tiktok.com/@tradingandtraveling) | 131,000 |
 | sean | Sean | [@seansmoney](https://www.tiktok.com/@seansmoney) | 75,000 (Sep 2026, self-stated — was 122,000, corrected 2026-10-05) |
@@ -39,7 +39,7 @@ Source: Hector, via Telegram. Net worth figures are SELF-DESCRIBED by the creato
 - Missing: platform (assumed TikTok?), YouTube/Instagram handles, portfolio breakdowns, blog URLs.
 
 | chris | Intentional Finance (Chris) | [@intentional.finance](https://www.tiktok.com/@intentional.finance) | TBC (added 2026-10-05, 3.3K followers, 72 videos) |
-| ciara | Ciara / Curated Wealth | [@ciara__anne](https://www.tiktok.com/@ciara__anne) | 100,000 invested (self-stated "zero to £100K in just under five years" — verified 2026-10-12) |
+| ciara | Ciara / Curated Wealth | [@ciara__anne](https://www.tiktok.com/@ciara__anne) | 100,000 invested (self-stated "zero to £100K in just under five years" — verified 2026-10-12; "multiple six figures invested" restated Dec 2026, no new total) |
 | cazzatime | Cameron 'Cazza' Smith | [@cazzatime](https://www.tiktok.com/@cazzatime) | TBC total (self-described components: ~£100K home equity on ~£280K mortgage at ~75% LTV, Oct 2026; £27,740 saved in under 3 years, Sep 2026 — verified 2026-11-01) |
 
 ## Engagement rates + video archive (2026-10-05)
