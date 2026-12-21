@@ -4,7 +4,7 @@ Source: Hector, via Telegram. Net worth figures are SELF-DESCRIBED by the creato
 
 | ID | Name | TikTok | Net Worth (self-described, £) |
 |----|------|--------|-------------------------------|
-| mia-rose | Mia Rose | [@miarosemcgrath](https://www.tiktok.com/@miarosemcgrath) | 200,000+ (multiple six-figure, £100K invested — Oct 2026 videos) |
+| mia-rose | Mia Rose | [@miarosemcgrath](https://www.tiktok.com/@miarosemcgrath) | 266,390 saved/invested total (self-stated 15 Dec 2026 portfolio video: S&S ISA £108,843.49 + GIA £14,309.10 + SIPP £21,153 + £100K company SIPP contribution + LISA £22,085.33 = £266,390.12 — verified 2026-12-21; was 200,000+ unconfirmed Oct) |
 | sophie-blank | Sophie Blank | [@itssophieblank](https://www.tiktok.com/@itssophieblank) | 250,000 invested (Nov 30 2026 caption "more than £250k invested" — verified 2026-12-07; net worth £240K Nov 15; was £230K Sep) |
 | james | James Money Stocker | [@jamesmoneystocker](https://www.tiktok.com/@jamesmoneystocker) | 209,000 |
 | trading | Trading & Traveling | [@tradingandtraveling](https://www.tiktok.com/@tradingandtraveling) | 131,000 |
@@ -165,3 +165,6 @@ BlondeBrokeAndBougie (not on TikTok), Taylor Price @pricelessstay (empty), Charl
 
 ### US batch 3 handles that did not resolve
 @micropayments (1 video only, no usable material), @shondamartin (0 videos), @basicfinancialliteracy (0 videos), @katherine.credito (no profile), @juansanchezoficial (0 videos). @sam_jarman and @christine.elizabeth already existed from prior batches (refreshed, 20 videos each).
+
+## UK batch (2026-12-15 intake)
+| Mia Westrap | [@miawestrap](https://www.tiktok.com/@miawestrap) | Not publicly stated (added to DB 2026-12-15; PhD student creator, 57.2K followers verified 2026-12-21; no self-described net worth/portfolio total found in 2026-12-21 weekly poll scan) | 57.2K |
