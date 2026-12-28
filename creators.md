@@ -72,7 +72,7 @@ Avg engagement = (likes+comments+shares)/views averaged across 20 most recent vi
 | Bret and Evey | [@bretandevey](https://www.tiktok.com/@bretandevey) | 294.6K |
 | Fellas Finance | [@fellasfinance](https://www.tiktok.com/@fellasfinance) | 85.3K |
 | Tommy Everitt | [@tommytalks.uk](https://www.tiktok.com/@tommytalks.uk) | 223 |
-| James (Money Stocker) | [@moneystocker](https://www.tiktok.com/@moneystocker) | 60.8K |
+| James (Money Stocker) | [@moneystocker](https://www.tiktok.com/@moneystocker) | £502,282 net worth incl. house equity (self-stated 26 Dec 2026 "final net worth update for 2026": £502,282 today vs £364,098 a year ago; portfolio incl. cash £426,346 — verified 2026-12-28; was £400K portfolio Oct 2026) | 61.4K |
 | Emmie (quant finance) | [@emmieedit](https://www.tiktok.com/@emmieedit) | 108.1K |
 | Tatiana | [@tatianamamixo](https://www.tiktok.com/@tatianamamixo) | 14.9K |
 | Ola (All Things Money) | [@allthingsmoney_](https://www.tiktok.com/@allthingsmoney_) | 6.5K |
